@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Big data
+*.parquet
+
+# Generated outputs
+src/bird_data_analyze/*.json
+src/bird_data_analyze/*.png
+# Virtual environments
+.venv

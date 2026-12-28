@@ -1,0 +1,30 @@
+[project]
+name = "bird-data-analyze"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "TiTo037412", email = "148553481+TiTo037412@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+]
+
+[project.scripts]
+bird-data-analyze = "bird_data_analyze:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=3.1.2.261202",
+]
