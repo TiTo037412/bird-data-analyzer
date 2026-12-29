@@ -1,7 +1,7 @@
 # Bird Data Analyzer
 
 ## Set Up
-2. Download the dataset `obs_aves_ebird_v1.parquet` and put it here:
+Download the dataset `obs_aves_ebird_v1.parquet` and put it here:
 
    ```
    src/obs_aves_ebird_v1.parquet
